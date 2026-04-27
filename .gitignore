@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Generated / temp
+node_modules/
+*.log
+.env
+.env.local
+
+# Large binary licensed assets — pull from team SSD, don't redistribute
+assets/fonts/*.otf
+assets/fonts/*.ttf
+assets/fonts/*.woff
+assets/fonts/*.woff2
+
+# Working files
+*.psd
+*.ai
+*.indd
+*.sketch
+*.fig

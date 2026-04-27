@@ -1,0 +1,231 @@
+/*
+  Asterisk Create — Design Tokens (CSS Custom Properties)
+
+  Drop this file into any web project to access the brand palette.
+  Pair with tokens for typography, spacing, and breakpoints (see DESIGN.md sections 3, 5, 8).
+
+  Usage:
+    background-color: var(--color-charcoal);
+    color: var(--color-off-white);
+    border-bottom: 1px solid var(--color-cherry-orange);
+*/
+
+:root {
+  /* ============================================
+     PRIMARY PALETTE
+     ============================================ */
+
+  --color-off-white:    #f5f5f5;
+  --color-flat-beige:   #ffeddc;
+  --color-yellow:       #ffc128;
+  --color-cherry-orange:#eb3f0e;
+  --color-charcoal:     #191919;
+
+  /* ============================================
+     SEMANTIC ROLES (light theme default)
+     ============================================ */
+
+  --color-bg:           var(--color-off-white);
+  --color-bg-alt:       var(--color-flat-beige);
+  --color-fg:           var(--color-charcoal);
+  --color-fg-muted:     rgba(25, 25, 25, 0.65);
+  --color-fg-subtle:    rgba(25, 25, 25, 0.45);
+
+  --color-accent:       var(--color-cherry-orange);
+  --color-accent-warm:  var(--color-yellow);
+
+  --color-border:       rgba(25, 25, 25, 0.12);
+  --color-border-strong:rgba(25, 25, 25, 0.25);
+
+  --color-rule:         var(--color-charcoal);  /* signature thin horizontal rules */
+
+  --color-focus:        var(--color-cherry-orange);
+
+  /* ============================================
+     COMPONENT TOKENS
+     ============================================ */
+
+  --color-btn-primary-bg:     var(--color-charcoal);
+  --color-btn-primary-fg:     var(--color-off-white);
+  --color-btn-primary-hover:  rgba(25, 25, 25, 0.9);
+
+  --color-btn-accent-bg:      var(--color-cherry-orange);
+  --color-btn-accent-fg:      var(--color-off-white);
+  --color-btn-accent-hover:   rgba(235, 63, 14, 0.9);
+
+  --color-btn-secondary-bg:   var(--color-off-white);
+  --color-btn-secondary-fg:   var(--color-charcoal);
+  --color-btn-secondary-bd:   var(--color-charcoal);
+
+  --color-card-bg:            var(--color-off-white);
+  --color-card-bg-warm:       var(--color-flat-beige);
+
+  --color-input-bd:           rgba(25, 25, 25, 0.4);
+  --color-input-bd-focus:     var(--color-cherry-orange);
+
+  /* ============================================
+     SHADOWS (use sparingly — flat is default)
+     ============================================ */
+
+  --shadow-card-hover: 0 4px 16px rgba(25, 25, 25, 0.08);
+  --shadow-modal:      0 8px 32px rgba(25, 25, 25, 0.12);
+
+  /* ============================================
+     TYPOGRAPHY
+     ============================================ */
+
+  --font-display: 'Trip Sans', 'Helvetica Neue', 'Anton', 'Archivo Black', 'Arial Black', sans-serif;
+  --font-body:    'Awesome Serif', 'Tiempos Text', 'Fraunces', 'Charter', 'Georgia', serif;
+
+  /* Type scale (digital) */
+  --font-size-display-xl:     96px;
+  --font-size-display-lg:     72px;
+  --font-size-display-md:     56px;
+  --font-size-display-sm:     40px;
+  --font-size-display-italic: 32px;
+  --font-size-body-lg:        18px;
+  --font-size-body-md:        16px;
+  --font-size-body-sm:        14px;
+  --font-size-caption:        12px;
+
+  /* Line heights */
+  --lh-display-tight:  1.0;
+  --lh-display:        1.1;
+  --lh-display-loose:  1.2;
+  --lh-body:           1.55;
+  --lh-body-loose:     1.7;
+
+  /* Weights */
+  --fw-black:   900;
+  --fw-bold:    700;
+  --fw-medium:  500;
+  --fw-regular: 400;
+
+  /* ============================================
+     SPACING (8pt baseline)
+     ============================================ */
+
+  --space-2xs: 4px;
+  --space-xs:  8px;
+  --space-sm:  16px;
+  --space-md:  24px;
+  --space-lg:  40px;
+  --space-xl:  64px;
+  --space-2xl: 96px;
+  --space-3xl: 128px;
+
+  /* ============================================
+     LAYOUT
+     ============================================ */
+
+  --container-max:    1280px;
+  --container-narrow: 768px;
+  --gutter:           24px;
+  --gutter-lg:        32px;
+
+  --radius-sharp: 0;
+  --radius-soft:  4px;
+  --radius-card:  8px;
+
+  --rule-thin:    1px;
+  --rule-medium:  2px;
+
+  /* ============================================
+     BREAKPOINTS (reference — apply via media queries)
+     ============================================ */
+
+  --bp-sm:  640px;
+  --bp-md:  768px;
+  --bp-lg:  1024px;
+  --bp-xl:  1280px;
+  --bp-2xl: 1536px;
+
+  /* ============================================
+     MOTION
+     ============================================ */
+
+  --motion-fast:    150ms;
+  --motion-default: 250ms;
+  --motion-slow:    400ms;
+  --easing-default: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================
+   DARK THEME (optional — invert surface/foreground)
+   ============================================ */
+
+[data-theme="dark"] {
+  --color-bg:           var(--color-charcoal);
+  --color-bg-alt:       #2a2a2a;
+  --color-fg:           var(--color-off-white);
+  --color-fg-muted:     rgba(245, 245, 245, 0.7);
+  --color-fg-subtle:    rgba(245, 245, 245, 0.5);
+
+  --color-border:       rgba(245, 245, 245, 0.15);
+  --color-border-strong:rgba(245, 245, 245, 0.3);
+
+  --color-card-bg:      #2a2a2a;
+  --color-card-bg-warm: var(--color-flat-beige); /* warm card on dark = inverse contrast */
+
+  --color-btn-primary-bg:     var(--color-off-white);
+  --color-btn-primary-fg:     var(--color-charcoal);
+  --color-btn-primary-hover:  rgba(245, 245, 245, 0.9);
+
+  --color-btn-secondary-bg:   transparent;
+  --color-btn-secondary-fg:   var(--color-off-white);
+  --color-btn-secondary-bd:   var(--color-off-white);
+}
+
+/* ============================================
+   UTILITY CLASSES (drop-in starters)
+   ============================================ */
+
+.ac-display-xl { font-family: var(--font-display); font-size: var(--font-size-display-xl); font-weight: var(--fw-black); line-height: var(--lh-display-tight); }
+.ac-display-lg { font-family: var(--font-display); font-size: var(--font-size-display-lg); font-weight: var(--fw-black); line-height: var(--lh-display); }
+.ac-display-md { font-family: var(--font-display); font-size: var(--font-size-display-md); font-weight: var(--fw-bold); line-height: var(--lh-display); }
+.ac-display-sm { font-family: var(--font-display); font-size: var(--font-size-display-sm); font-weight: var(--fw-bold); line-height: var(--lh-display-loose); }
+
+.ac-italic-kicker {
+  font-family: var(--font-body);
+  font-size: var(--font-size-display-italic);
+  font-style: italic;
+  color: var(--color-cherry-orange);
+  line-height: var(--lh-display-loose);
+}
+
+.ac-body-lg { font-family: var(--font-body); font-size: var(--font-size-body-lg); line-height: var(--lh-body); }
+.ac-body-md { font-family: var(--font-body); font-size: var(--font-size-body-md); line-height: var(--lh-body); }
+.ac-body-sm { font-family: var(--font-body); font-size: var(--font-size-body-sm); line-height: var(--lh-body); }
+.ac-caption { font-family: var(--font-body); font-size: var(--font-size-caption); line-height: var(--lh-body); }
+
+.ac-rule-under { border-bottom: var(--rule-medium) solid var(--color-rule); padding-bottom: var(--space-xs); }
+
+.ac-btn-primary {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--color-btn-primary-bg);
+  color: var(--color-btn-primary-fg);
+  border: none;
+  border-radius: var(--radius-soft);
+  padding: var(--space-sm) var(--space-lg);
+  cursor: pointer;
+  transition: background var(--motion-default) var(--easing-default);
+}
+.ac-btn-primary:hover { background: var(--color-btn-primary-hover); }
+
+.ac-btn-accent {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: var(--color-btn-accent-bg);
+  color: var(--color-btn-accent-fg);
+  border: none;
+  border-radius: var(--radius-soft);
+  padding: var(--space-sm) var(--space-lg);
+  cursor: pointer;
+  transition: background var(--motion-default) var(--easing-default);
+}
+.ac-btn-accent:hover { background: var(--color-btn-accent-hover); }

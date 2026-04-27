@@ -1,0 +1,91 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$description": "Asterisk Create — Design Tokens (W3C draft format). Mirrors tokens/colors.css for tooling that prefers JSON.",
+  "color": {
+    "primary": {
+      "off-white":      { "$value": "#f5f5f5", "$type": "color", "$description": "Primary light surface" },
+      "flat-beige":     { "$value": "#ffeddc", "$type": "color", "$description": "Warm secondary surface, editorial sections" },
+      "yellow":         { "$value": "#ffc128", "$type": "color", "$description": "Logo color variant, supportive accent" },
+      "cherry-orange":  { "$value": "#eb3f0e", "$type": "color", "$description": "Signature accent — italic display kickers, decorative highlights, focus states" },
+      "charcoal":       { "$value": "#191919", "$type": "color", "$description": "Primary dark, body text on light, dominant background for hero moments" }
+    },
+    "semantic": {
+      "bg":        { "$value": "{color.primary.off-white}", "$type": "color" },
+      "bg-alt":    { "$value": "{color.primary.flat-beige}", "$type": "color" },
+      "fg":        { "$value": "{color.primary.charcoal}", "$type": "color" },
+      "accent":    { "$value": "{color.primary.cherry-orange}", "$type": "color" },
+      "rule":      { "$value": "{color.primary.charcoal}", "$type": "color" },
+      "focus":     { "$value": "{color.primary.cherry-orange}", "$type": "color" }
+    }
+  },
+  "typography": {
+    "family": {
+      "display": { "$value": "'Trip Sans', 'Helvetica Neue', 'Anton', 'Archivo Black', sans-serif", "$type": "fontFamily" },
+      "body":    { "$value": "'Awesome Serif', 'Tiempos Text', 'Fraunces', 'Charter', 'Georgia', serif", "$type": "fontFamily" }
+    },
+    "weight": {
+      "black":   { "$value": 900, "$type": "fontWeight" },
+      "bold":    { "$value": 700, "$type": "fontWeight" },
+      "medium":  { "$value": 500, "$type": "fontWeight" },
+      "regular": { "$value": 400, "$type": "fontWeight" }
+    },
+    "size": {
+      "display-xl":     { "$value": "96px", "$type": "dimension" },
+      "display-lg":     { "$value": "72px", "$type": "dimension" },
+      "display-md":     { "$value": "56px", "$type": "dimension" },
+      "display-sm":     { "$value": "40px", "$type": "dimension" },
+      "display-italic": { "$value": "32px", "$type": "dimension" },
+      "body-lg":        { "$value": "18px", "$type": "dimension" },
+      "body-md":        { "$value": "16px", "$type": "dimension" },
+      "body-sm":        { "$value": "14px", "$type": "dimension" },
+      "caption":        { "$value": "12px", "$type": "dimension" }
+    },
+    "line-height": {
+      "display-tight": { "$value": 1.0,  "$type": "number" },
+      "display":       { "$value": 1.1,  "$type": "number" },
+      "display-loose": { "$value": 1.2,  "$type": "number" },
+      "body":          { "$value": 1.55, "$type": "number" },
+      "body-loose":    { "$value": 1.7,  "$type": "number" }
+    }
+  },
+  "spacing": {
+    "2xs": { "$value": "4px",   "$type": "dimension" },
+    "xs":  { "$value": "8px",   "$type": "dimension" },
+    "sm":  { "$value": "16px",  "$type": "dimension" },
+    "md":  { "$value": "24px",  "$type": "dimension" },
+    "lg":  { "$value": "40px",  "$type": "dimension" },
+    "xl":  { "$value": "64px",  "$type": "dimension" },
+    "2xl": { "$value": "96px",  "$type": "dimension" },
+    "3xl": { "$value": "128px", "$type": "dimension" }
+  },
+  "radius": {
+    "sharp": { "$value": "0px", "$type": "dimension" },
+    "soft":  { "$value": "4px", "$type": "dimension" },
+    "card":  { "$value": "8px", "$type": "dimension" }
+  },
+  "rule": {
+    "thin":   { "$value": "1px", "$type": "dimension" },
+    "medium": { "$value": "2px", "$type": "dimension" }
+  },
+  "shadow": {
+    "card-hover": { "$value": "0 4px 16px rgba(25, 25, 25, 0.08)", "$type": "shadow" },
+    "modal":      { "$value": "0 8px 32px rgba(25, 25, 25, 0.12)", "$type": "shadow" }
+  },
+  "breakpoint": {
+    "sm":  { "$value": "640px",  "$type": "dimension" },
+    "md":  { "$value": "768px",  "$type": "dimension" },
+    "lg":  { "$value": "1024px", "$type": "dimension" },
+    "xl":  { "$value": "1280px", "$type": "dimension" },
+    "2xl": { "$value": "1536px", "$type": "dimension" }
+  },
+  "motion": {
+    "duration": {
+      "fast":    { "$value": "150ms", "$type": "duration" },
+      "default": { "$value": "250ms", "$type": "duration" },
+      "slow":    { "$value": "400ms", "$type": "duration" }
+    },
+    "easing": {
+      "default": { "$value": "cubic-bezier(0.4, 0, 0.2, 1)", "$type": "cubicBezier" }
+    }
+  }
+}
